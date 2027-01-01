@@ -20,7 +20,7 @@ print("Unpacked values:", a, b, c)
 # 2. Sets
 print("\n--- Sets ---")
 
-numbers = {1, 2, 2, 3, 4, 4, 5}
+numbers = {1, 2, 3, 4, 5}
 
 print("Original set:", numbers)
 

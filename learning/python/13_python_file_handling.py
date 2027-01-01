@@ -14,7 +14,7 @@ print("File created successfully.")
 # 2. Read from a file
 print("\n--- Reading File ---")
 
-with open("student.txt", "r") as file:
+with open("student.txt") as file:
     content = file.read()
     print(content)
 
@@ -31,13 +31,13 @@ print("New information added.")
 # 4. Read updated content
 print("\n--- Updated File ---")
 
-with open("student.txt", "r") as file:
+with open("student.txt") as file:
     print(file.read())
 
 
 # 5. Read line by line
 print("--- Reading Line by Line ---")
 
-with open("student.txt", "r") as file:
+with open("student.txt") as file:
     for line in file:
         print(line.strip())

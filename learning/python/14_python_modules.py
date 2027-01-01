@@ -1,9 +1,9 @@
 # Python Modules
 
 # Built-in modules
+import datetime
 import math
 import random
-import datetime
 
 print("--- Math Module ---")
 print("Square root:", math.sqrt(64))

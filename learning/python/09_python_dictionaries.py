@@ -4,7 +4,7 @@ student = {
     "name": "Pranav",
     "course": "B.Tech CSE",
     "year": 3,
-    "university": "Amity University"
+    "university": "Amity University",
 }
 
 # Access values

@@ -1,14 +1,14 @@
 # Student Data Analysis Project
 
-import pandas as pd
 import numpy as np
+import pandas as pd
 
 # 1. Create student dataset
 data = {
     "Name": ["Aman", "Riya", "Rahul", "Priya", "Karan"],
     "Python": [85, 92, 78, 95, 70],
     "Java": [80, 88, 75, 90, 72],
-    "DBMS": [82, 94, 80, 92, 68]
+    "DBMS": [82, 94, 80, 92, 68],
 }
 
 df = pd.DataFrame(data)
@@ -21,6 +21,7 @@ df["Total"] = df[["Python", "Java", "DBMS"]].sum(axis=1)
 # 3. Calculate average marks
 df["Average"] = df[["Python", "Java", "DBMS"]].mean(axis=1)
 
+
 # 4. Assign grades
 def calculate_grade(average):
     if average >= 90:
@@ -31,6 +32,7 @@ def calculate_grade(average):
         return "C"
     else:
         return "D"
+
 
 df["Grade"] = df["Average"].apply(calculate_grade)
 

@@ -2,8 +2,8 @@
 
 # 1. Class and Object
 
-class Student:
 
+class Student:
     def __init__(self, name, course, year):
         self.name = name
         self.course = course
@@ -23,14 +23,13 @@ student1.display()
 
 # 2. Inheritance
 
-class Animal:
 
+class Animal:
     def speak(self):
         print("Animal makes a sound")
 
 
 class Dog(Animal):
-
     def bark(self):
         print("Dog barks")
 
@@ -44,8 +43,8 @@ dog.bark()
 
 # 3. Encapsulation
 
-class BankAccount:
 
+class BankAccount:
     def __init__(self, balance):
         self.__balance = balance
 
@@ -61,14 +60,13 @@ print("Balance:", account.get_balance())
 
 # 4. Polymorphism
 
-class Cat:
 
+class Cat:
     def speak(self):
         print("Cat meows")
 
 
 class Cow:
-
     def speak(self):
         print("Cow moos")
 

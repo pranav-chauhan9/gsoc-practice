@@ -7,7 +7,7 @@ print("--- Creating a DataFrame ---")
 data = {
     "Name": ["Aman", "Riya", "Rahul", "Priya"],
     "Age": [20, 21, 22, 20],
-    "Marks": [85, 92, 78, 95]
+    "Marks": [85, 92, 78, 95],
 }
 
 df = pd.DataFrame(data)

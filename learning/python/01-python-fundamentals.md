@@ -83,7 +83,7 @@ print(a * b)
 print(a / b)
 print(a // b)
 print(a % b)
-print(a ** b)
+print(a**b)
 ```
 
 ### Comparison operators
@@ -240,11 +240,7 @@ print(numbers)
 Dictionaries store key-value pairs.
 
 ```python
-student = {
-    "name": "Pranav",
-    "course": "B.Tech CSE",
-    "language": "Python"
-}
+student = {"name": "Pranav", "course": "B.Tech CSE", "language": "Python"}
 
 print(student["name"])
 
@@ -263,6 +259,7 @@ Functions are reusable blocks of code.
 def add(a, b):
     return a + b
 
+
 result = add(10, 20)
 print(result)
 ```
@@ -272,6 +269,7 @@ print(result)
 ```python
 def greet(name="Student"):
     print(f"Hello, {name}")
+
 
 greet()
 greet("Pranav")
@@ -375,7 +373,7 @@ print(math.factorial(5))
 A concise way to create lists.
 
 ```python
-squares = [number ** 2 for number in range(1, 6)]
+squares = [number**2 for number in range(1, 6)]
 
 print(squares)
 ```

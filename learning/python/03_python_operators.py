@@ -11,7 +11,7 @@ print("Multiplication:", a * b)
 print("Division:", a / b)
 print("Floor Division:", a // b)
 print("Modulus:", a % b)
-print("Exponent:", a ** 2)
+print("Exponent:", a**2)
 
 # Comparison Operators
 print("\n--- Comparison Operators ---")
