@@ -444,3 +444,29 @@ python -m pip list
 - [ ] Practice exercises
 
 **Goal:** Understand the fundamentals and write small Python programs independently before moving to advanced Python, FastAPI and AI/ML.
+## Best Practices for Python Development
+
+Follow these practices when writing Python programs:
+
+1. Use meaningful variable and function names.
+2. Follow PEP 8 coding conventions.
+3. Write small functions that perform one task.
+4. Handle exceptions properly.
+5. Add comments where the logic needs clarification.
+6. Use virtual environments for project dependencies.
+7. Write unit tests for important functions.
+8. Use Git to track changes.
+
+### Example: Writing a Clean Function
+
+```python
+def calculate_average(numbers: list[float]) -> float:
+    """Calculate the average of a list of numbers."""
+    if not numbers:
+        raise ValueError("The list cannot be empty")
+
+    return sum(numbers) / len(numbers)
+
+
+scores = [80, 90, 85]
+print(calculate_average(scores))
